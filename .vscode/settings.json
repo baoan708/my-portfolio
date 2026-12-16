@@ -1,0 +1,8 @@
+{
+  "editor.tabSize": 2,
+  "files.eol": "\n",
+  "files.exclude": {
+    "dist": true
+  },
+  "liveServer.settings.port": 5500
+}

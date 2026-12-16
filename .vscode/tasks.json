@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Portfolio: Preview",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "server.mjs"
+      ],
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Portfolio: Check my projects",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "tools/check-projects.mjs"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Portfolio: Build website",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "build.mjs"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

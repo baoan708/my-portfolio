@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+<defs><pattern id="grid" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M90 0H0V90" stroke="#796b58" stroke-opacity=".09" stroke-width=".7"/></pattern><pattern id="ticks" width="20" height="18" patternUnits="userSpaceOnUse"><path d="M0 0v7" stroke="#594838" stroke-opacity=".23"/></pattern></defs>
+<path fill="url(#grid)" d="M0 0h1440v900H0z"/>
+<g stroke="#943e29"><circle cx="1390" cy="440" r="295" stroke-opacity=".17" stroke-width="1.2"/><circle cx="1390" cy="440" r="278" stroke-opacity=".09"/><path d="M-110 840C90 610 205 580 360 660" stroke-opacity=".15" stroke-width="32"/><path d="M-75 845C95 655 210 610 340 681" stroke-opacity=".18" stroke-width="1.2"/></g>
+<g stroke="#66533f" stroke-opacity=".37" stroke-width="1"><path d="M24 65h25m-12-12v25M1391 65h25m-12-12v25M24 840h25m-12-12v25M1391 840h25m-12-12v25"/><path d="M420 35h-18v18m636-18h18v18M402 790v18h18m618 0h18v-18"/></g>
+<path fill="url(#ticks)" d="M65 24h360v18H65zM1015 866h360v18h-360z"/>
+<g fill="#705b45" fill-opacity=".48" font-family="monospace" font-size="9" letter-spacing="2"><text x="65" y="63">KEAN VO / VISUAL JOURNAL</text><text x="1110" y="849">FRAME — 001</text></g>
+</svg>
