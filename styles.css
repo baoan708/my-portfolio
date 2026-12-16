@@ -260,3 +260,10 @@ main{max-width:none;padding:0 4vw}.about-section{display:grid;grid-template-colu
 @media(max-width:900px) and (min-width:701px){.reference-hero nav{gap:23px}.reference-hero nav a{font-size:16px}.reference-hero nav a small{font-size:7px}.reference-hero nav .nav-contact{padding-inline:16px}}
 @media(max-width:700px){.reference-hero nav{gap:22px 30px}.reference-hero nav a{font-size:19px;padding:12px 0 18px}.reference-hero nav a small{font-size:8px}.reference-hero nav .nav-contact{padding:15px 22px 18px}}
 @media(prefers-reduced-motion:reduce){.reference-hero nav a span,.reference-hero nav a span:after,.reference-hero nav .nav-contact:before{transition:none}}
+
+/* SVG icons preserve their appearance on iOS, Android and desktop. */
+.ui-vector{display:inline-block;width:1em;height:1em;vertical-align:-.12em;flex-shrink:0;color:inherit;overflow:visible}
+.poster-star .ui-star,.heading-star .ui-star,.about-section-heading h2>span .ui-star{display:block;width:1em;height:1em}
+.hero-feature-title>span{display:grid;place-items:center}.hero-feature-title>span .ui-arrow{width:65%;height:65%}
+.wide-capsule>span,.small-capsule>span,.project-arrow,.photo-wall-item>span{display:grid;place-items:center}
+.wide-capsule>span .ui-arrow,.small-capsule>span .ui-arrow,.project-arrow .ui-arrow,.photo-wall-item>span .ui-arrow{width:1em;height:1em}
